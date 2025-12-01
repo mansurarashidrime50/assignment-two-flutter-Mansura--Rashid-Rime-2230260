@@ -1,0 +1,13 @@
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/icudtl.dat
+D:/Assignment2ui/build/windows/x64/runner/Debug/flutter_windows.dll
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin.json
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.json
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/FontManifest.json
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/kernel_blob.bin
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/NativeAssetsManifest.json
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES.Z
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+D:/Assignment2ui/build/windows/x64/runner/Debug/data/flutter_assets/shaders/ink_sparkle.frag

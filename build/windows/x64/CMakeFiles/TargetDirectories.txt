@@ -1,0 +1,10 @@
+D:/Assignment2ui/build/windows/x64/CMakeFiles/INSTALL.dir
+D:/Assignment2ui/build/windows/x64/CMakeFiles/ALL_BUILD.dir
+D:/Assignment2ui/build/windows/x64/CMakeFiles/ZERO_CHECK.dir
+D:/Assignment2ui/build/windows/x64/flutter/CMakeFiles/flutter_wrapper_plugin.dir
+D:/Assignment2ui/build/windows/x64/flutter/CMakeFiles/flutter_wrapper_app.dir
+D:/Assignment2ui/build/windows/x64/flutter/CMakeFiles/flutter_assemble.dir
+D:/Assignment2ui/build/windows/x64/flutter/CMakeFiles/INSTALL.dir
+D:/Assignment2ui/build/windows/x64/runner/CMakeFiles/assignment2ui.dir
+D:/Assignment2ui/build/windows/x64/runner/CMakeFiles/INSTALL.dir
+D:/Assignment2ui/build/windows/x64/runner/CMakeFiles/ALL_BUILD.dir
